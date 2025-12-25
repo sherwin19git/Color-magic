@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "Sherwin",
+			"path": ".."
+		},
+		{
+			"name": "weather-app",
+			"path": "../../sean/weather-app"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Sherwin"
+	}
+}

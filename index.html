@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Magic - Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎨 Color Magic</h1>
+            <p class="subtitle">Generate Beautiful Color Palettes</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Search Controls Section -->
+            <section class="controls-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="colorInput" 
+                        class="color-input" 
+                        placeholder="Enter a color name or hex code"
+                        maxlength="20"
+                    >
+                    <button id="searchBtn" class="btn btn-primary" onclick="generatePalette()">
+                        Generate Palette
+                    </button>
+                </div>
+
+                <!-- Error Container -->
+                <div id="errorContainer" class="error-container" style="display: none;">
+                    <span id="errorMessage" class="error-message"></span>
+                    <button class="error-close" onclick="closeError()">&times;</button>
+                </div>
+
+                <!-- Loading Spinner -->
+                <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Loading palette...</p>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="resultsSection" class="results-section" style="display: none;">
+                <h2>Generated Palette</h2>
+                <div class="palette-container" id="paletteContainer">
+                    <!-- Color cards will be inserted here -->
+                </div>
+            </section>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" style="display: none;">
+                <p>No palette generated yet. Enter a color name or hex code to get started!</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
